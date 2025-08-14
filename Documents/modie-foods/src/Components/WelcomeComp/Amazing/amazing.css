@@ -1,0 +1,182 @@
+.amazing-container{
+    display: flex;
+    padding:  4rem;
+    gap: 15rem;
+}
+
+.amazing-image{
+    width: 50%;
+
+}
+
+.amazing-img{
+    height: 700px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.amazing-right{
+    width: 50%; 
+    padding: 5rem;
+    padding-top: 7rem;
+    padding-left: 0;
+}
+.learn-title{
+    padding-bottom: 20px;
+}
+.learn-span{
+    font-size: 1rem;
+    color: orange;
+}
+.amazing-title{
+    font-size: 2.5rem;
+    font-weight: bold;
+    padding-bottom: 20px;
+    
+}
+
+.amazing-para{
+    text-align: justify;
+    padding-bottom: 2.3rem;
+}
+
+.amazing-button{
+    display: flex;
+    gap: 40px;
+    padding-bottom: 2rem;
+}
+
+.amazing-btn1, .amazing-btn2{
+    padding: 0.7rem 2.2rem;
+    border-radius: 20px;
+}
+
+.amazing-btn1{
+    border: none;
+    background-color: orange;
+    color: white;
+}
+
+.amazing-btn2{
+    font-weight: bold;
+    background-color: white;
+    color: black;
+}
+
+
+.amazing-bottom{
+    display: flex;
+    gap: 2rem;
+}
+
+.amazing-best{
+    width: 30%;
+}
+
+.cake-span{
+    display: flex;
+    padding-bottom: 0.5rem;
+    padding-left: 5px;
+}
+
+.best-title{
+    display: flex;
+    padding-bottom: 0.4rem;
+    font-size: 1.2rem;
+}
+
+.best-text{
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+    .amazing-container{
+        flex-direction: column;
+        padding: 4.5rem;
+        gap: 2rem;
+    }
+    .amazing-image{
+        width: 100%;
+
+    }
+    .amazing-img{
+        width: 100%;
+
+    }
+    .amazing-right{
+        width: 100%;
+        text-align: center;
+        
+    }
+    .amazing-para{
+        text-align: center;
+    }
+    .amazing-button{
+        justify-content: center;
+    }
+    .amazing-bottom{
+        text-align: left;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 428px) {
+    .amazing-container{
+        padding: 6rem 2rem;
+        margin-top: 3rem;
+        flex-direction: column;
+        position: relative;
+        margin-top: 0rem;
+        margin-left: -0.8rem;
+    }
+    .amazing-img{
+        width: 100%;
+        height: 350px;
+        border-radius: 10px;
+    }
+
+    .amazing-image{
+        width: 100%;
+        /* background-color: green; */
+        padding-left: 0.9rem;
+    }
+
+    .amazing-right {
+        padding: 1rem;
+
+        justify-content: center;
+        align-items: right;
+        padding-top: 0;
+        
+    }
+
+    .amazing-text {
+        text-align: center;
+    }
+
+    .amazing-title {
+        text-align: center;
+        font-size: 2rem;
+    }
+    .amazing-para{
+        text-align: center;
+    }
+    .best-title{
+        text-align: justify;
+    }
+    .amazing-button{
+        flex-direction: column;
+    }
+    .amazing-bottom{
+        width: 100%;
+        flex-direction: column;
+    }
+    .amazing-best{
+        width: 100%;
+    }
+    .best-text{
+        width: 100%;
+    }
+
+}
+

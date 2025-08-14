@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative-Absolute</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        
+        }
+
+        .relative{
+            border: 2px solid red;
+            position: relative;
+        }
+        
+        .first-child{
+            background-color: brown;
+            color: white;
+            max-width: 500px;
+        }
+        .second-child{
+            background-color: blue;
+            color: white;
+            max-width: 500px;
+            position: absolute;
+            top: 700px;
+            left: 100px;
+        }
+    </style>
+    
+</head>
+<body>
+    <h1>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi illum iure hic fugit iste ea omnis unde. Et nam dolorem, expedita optio, earum non tempore accusantium placeat maiores eveniet voluptas.
+        Ducimus ad pariatur magnam culpa cum recusandae reprehenderit quo eum voluptates accusantium, non labore quaerat, officiis eligendi nostrum consectetur aperiam. Dolorum, maiores unde quisquam ratione impedit ea corporis natus distinctio.
+    </h1>
+    <div class="relative">
+        <p class="first-child"> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illo, ducimus quas atque corrupti porro commodi quis velit eos harum, tempore tempora repudiandae cupiditate ipsam. Sint dicta illo soluta pariatur est?</p>
+        <p class="second-child"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate commodi nobis voluptas, eius quae animi rerum consequuntur tempore quia necessitatibus incidunt quaerat aliquid debitis magni qui pariatur dignissimos! Aliquid, perspiciatis.</p>
+    </div>
+    
+</body>
+</html>

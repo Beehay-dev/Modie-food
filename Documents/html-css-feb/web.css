@@ -1,0 +1,17 @@
+.name-web{
+    margin-top: 100px;
+    text-align: center;
+    border: 2px solid #21214a;
+    
+
+    
+}
+.new-web{
+    display: flex;
+    
+
+
+}
+.cent{
+    justify-content: center;
+}

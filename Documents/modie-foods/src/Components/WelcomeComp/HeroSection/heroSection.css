@@ -1,0 +1,207 @@
+.heroImg {
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+    opacity: 0.5; 
+}
+
+.hero-container {
+    position: relative; 
+    /* background-color: green; */
+    height: 50rem;
+   
+    /* opacity: 0.7; */
+    /* z-index: 1000; */
+}
+
+.heroImage {
+     height: 70rem;
+}
+
+.nav-control {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.overall-hero-div{
+    display: flex;
+    gap: 60px;
+    padding: 4rem;
+    position: absolute;
+    top: 150px;
+    left: 0px;
+}
+
+.left-text{
+    padding-top: 3rem;  
+
+    width: 50%;
+}
+
+.right-Image {
+    width: 50%;
+}
+
+.right-Img{
+    height: 400px;
+    width: 100%;
+    border-radius: 20px;
+}
+
+
+.fresh-span{
+    color: orange;
+}
+
+.fresh-title{
+    font-size: 3.3rem;
+}
+.fresh-button{
+    display: flex;
+    margin-top: 1rem;
+    gap: 20px;
+}
+.fresh-btn1{
+    padding: 0.5rem 1.4rem;
+    border-radius: 30px;
+    border: none;
+    background-color: orange;
+    color: white;
+}
+
+.fresh-btn2{
+    padding: 0.5rem 1.4rem;
+    border-radius: 30px;
+}
+.happy, .ratings{
+    font-weight: bold;
+    margin-top: 0.3rem;
+}
+.freshPro{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: -1.5%;
+}
+
+.freshPro:first-child{
+    margin-left: 0;
+}
+
+.fresh-profiles{
+    margin-top: 1rem;
+    margin-bottom: 4px;
+}
+
+/* RESPONSIVENESS FOR TAB AND MOBILES */
+
+/* 1024px = desktop screen size */
+/* 768x = tab screen sizes */
+/* 428px = mobile screen sizes */
+
+@media (max-width : 768px) {
+    .overall-hero-div{
+        flex-direction: column;
+    }
+
+    .left-text{
+        width: 100%;
+        text-align: center;
+    }
+
+    .fresh-button{
+        justify-content: center;
+    }
+    .right-Image{
+        margin-top: 13rem;
+        width: 100%;
+    }
+}
+
+@media (max-width : 428px) {
+    .overall-hero-div{
+
+        margin-top: -19rem;
+        gap: 0;
+        width: 100%;
+        /* background-color: red; */
+        padding: 2rem;
+        position: static;
+
+
+    }
+    .left-text{
+        position: absolute;
+        top: 200px;
+        left: 0;
+        width: 100%;
+        text-align: center;
+    }
+    .fresh-title{
+        margin-bottom: 1rem;
+        width: 100%;
+    }
+
+    .right-Image{
+        margin-top: 0;
+        width: 100%;
+        /* background-color: red; */
+    }
+
+    .right-Img {
+        height: 300px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .hero-guard {
+    position: relative;
+    height: 20rem;
+}
+
+.heroImage {
+    width: 100%;
+
+}
+
+.heroImg {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    opacity: 0.6;
+
+    
+}
+
+.nav-control {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: transparent;
+} */

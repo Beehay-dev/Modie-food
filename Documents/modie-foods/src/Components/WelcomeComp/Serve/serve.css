@@ -1,0 +1,184 @@
+.serve-container{
+    display: flex;
+    gap: 40px;
+    padding: 4rem;
+}
+
+.serve-left {
+    width: 20%;
+    
+}
+.serve-title{
+    font-size: 20px;
+    font-weight: bold;
+}
+.serve-text, .offer-title, .serve-line{
+    margin-top: 0.8rem;
+}
+.serve-text{
+    text-align: justify;
+}
+
+
+.serve-caption{
+    font-size: 13px;
+    margin-top: 0.5rem;
+}
+
+
+.time-guard{
+    display: flex;
+    gap: 10px;
+    padding: 0.2rem;
+}
+
+.time-card{
+    margin-top: 0.3rem;
+    background-color: rgb(120, 197, 120);
+    padding: 0.5rem 0.3rem ;
+    font-size: 13px;
+    color: #fff;
+    text-align: center;
+    border-radius: 5px;
+}
+.days-num{
+    font-size: 20px;
+}
+
+.order-button{
+    margin-top: 0.8rem;
+}
+
+.time-line{
+    width: 100%;
+    height: 1px;
+    background-color: #eaece8;
+    margin-top: 0.5rem;
+}
+.serve-line{
+    height: 1px;
+    width: 100%;
+    background-color: rgb(170, 169, 169)
+}
+
+.order-btn{
+    padding: 0.5rem 1.4rem;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    background-color: orange;
+}
+
+
+.days-text{
+    margin-top: 0.5rem;
+}
+
+
+/* Serve right codes */
+.serve-right{
+    /* background-color: red; */
+    display: flex;
+    width: 80%;
+    gap: 100px;
+    margin: auto;
+    text-align: center;
+}
+.fruit-card{
+    width: 100%;
+
+}
+.fruit-img{
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+   
+}
+.fruit-content{
+    margin-top: -0.5rem;
+    padding-top: 0.3rem;
+    border: 1.5px solid #eaece8;
+}
+.fruit-title, .price-wrapper, .fruit-status, .discount{
+    margin-top: 0.3rem;
+}
+.fruit-title{
+    font-size: 15px;
+}
+.fruit-stock{
+    color: rgb(62, 104, 62);
+    font-size: 12px;
+    font-weight: bold;
+}
+.discount{
+    font-size: 14px;
+}
+.new-price{
+    font-size: 15px;
+    font-weight: bold;
+}
+.old-price{
+    text-decoration: line-through;
+}
+.price-wrapper{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0.3rem;
+    gap: 20px;
+
+}
+
+@media   (max-width: 768px) {
+  .serve-container {
+    margin-top: 30rem;
+    flex-direction: column;
+    padding: 4.5rem;
+    gap: 2rem;
+    width: 100%;
+  }
+
+  .serve-left,
+  .serve-right {
+    width: 100%;
+  }
+  .offer-title{
+    text-align: center;
+  }
+  .time-guard{
+    justify-content:center;
+  }
+  .order-button{
+    display: flex;
+    justify-content: center;
+  }
+  .serve-right{
+    flex-direction: column;
+  }
+
+  
+}
+
+@media (max-width : 428px ) {
+    .serve-container{
+        margin-top: 23rem;
+        width: 100%;
+        padding: 2rem;
+        /* background-color: blue; */
+        position: relative;
+    }
+    .serve-left{
+        width: 100%;
+    }
+    .fruit-card{
+        height: 300px;
+    }
+
+    .serve-left, .serve-right{
+        width: 100%;
+    }
+    .serve-title, .serve-caption{
+        text-align: center ;
+    }
+
+
+}

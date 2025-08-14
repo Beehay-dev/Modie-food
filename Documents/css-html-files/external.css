@@ -1,0 +1,19 @@
+/* using class selector */
+
+.lorem{
+
+    border: 3px dashed brown;
+    font-style: italic;
+    font-size: 25px;
+}
+
+/* using id selector */
+
+#lorem{
+    border: 3px solid brown;
+    font-style: italic;
+    font-size: 23px;
+
+}
+
+

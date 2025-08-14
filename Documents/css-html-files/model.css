@@ -1,0 +1,12 @@
+.float{
+
+    border: 5px solid rgb(6, 6, 90);
+
+}
+
+.float img{
+    border: 10px broken peachpuff;
+    float: left;
+    margin-right: 10px;
+    
+}

@@ -1,0 +1,40 @@
+.main{
+    margin-top: 100px;
+    text-align: center;
+}
+.image{
+    display: block; 
+    width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: none;
+}
+.in{
+     display: block;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 250px ;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+.btn-wrapper{
+    display: flex;
+    justify-content: center;
+}
+
+.btn{
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 30px;
+    background: #dfe1dfe5;
+    border: 0px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-radius: 5px;
+}  
+
+
+
